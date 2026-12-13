@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bahasa Indonesia. Resource yang belum tersedia di sini memakai fallback bawaan. -->
+    <string name="app_name">PetitMeow</string>
+
+    <string name="common_close">Tutup</string>
+    <string name="common_back">Kembali</string>
+    <string name="common_save">Simpan</string>
+    <string name="common_copy">Salin</string>
+    <string name="common_rename">Ganti nama</string>
+    <string name="common_delete">Hapus</string>
+    <string name="common_loading">Memuat…</string>
+    <string name="dialog_confirm">OK</string>
+    <string name="common_restart">Mulai ulang</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="common_expand_action">Buka</string>
+    <string name="common_collapse_action">Tutup</string>
+
+    <string name="tasks_project_load_failed">Gagal memuat proyek. Periksa diagnostik di Beranda.</string>
+    <string name="tasks_reload">Muat ulang</string>
+    <string name="tasks_empty_config_title">Belum ada konfigurasi</string>
+    <string name="tasks_empty_config_hint">Ketuk pemilih di atas untuk membuat konfigurasi kosong, atau mulai dari templat</string>
+    <string name="tasks_empty_task_title">Belum ada tugas</string>
+    <string name="tasks_empty_task_hint">Pilih tugas yang akan dijalankan dari katalog tugas</string>
+    <string name="tasks_add_task">Tambah tugas</string>
+    <string name="tasks_live_preview">Pratinjau langsung</string>
+    <string name="virtual_display_task_running">Tugas sedang berjalan</string>
+    <string name="virtual_display_game_stopped">Aplikasi berhenti</string>
+    <string name="virtual_display_app_drifted">Di luar layar</string>
+    <string name="virtual_display_idle">Tidak aktif</string>
+    <string name="virtual_display_ready">Siap</string>
+    <string name="tasks_preview_exit_fullscreen">Keluar dari layar penuh</string>
+    <string name="tasks_remove">Hapus dari daftar</string>
+    <string name="tasks_drag_reorder">Seret untuk mengurutkan</string>
+    <string name="tasks_rename">Ganti nama</string>
+    <string name="tasks_duplicate">Duplikat</string>
+    <string name="tasks_rename_dialog_title">Ganti nama tugas</string>
+    <string name="tasks_rename_label">Nama</string>
+    <string name="tasks_copy_suffix"> (Salinan)</string>
+    <string name="tasks_description_title">Deskripsi tugas</string>
+
+    <string name="runner_start">Mulai tugas</string>
+    <string name="runner_foreground_blocked">Mode latar depan aktif; beralihlah ke mode latar belakang terlebih dahulu</string>
+    <string name="runner_foreground_schedule_blocked">Mode latar depan tidak dapat memulai jadwal secara otomatis; gunakan mode latar belakang</string>
+    <string name="runner_background_unsupported">Mode latar belakang tidak tersedia di Android di bawah versi 10</string>
+    <string name="runner_stop">Berhenti</string>
+    <string name="runner_stopping">Menghentikan…</string>
+
+    <string name="config_title">Konfigurasi</string>
+    <string name="config_select">Pilih konfigurasi</string>
+    <string name="config_copy_name">Salinan %1$s</string>
+    <string name="config_create_from_template">Buat dari templat</string>
+    <string name="config_template_list_hint">Pratinjau isi templat dan pilih tugas yang diperlukan sebelum membuatnya</string>
+    <string name="config_name_label">Nama konfigurasi</string>
+    <string name="config_included_tasks">Tugas yang disertakan</string>
+    <string name="config_included_count">%1$d/%2$d</string>
+    <string name="config_create_use">Buat dan gunakan</string>
+    <string name="config_task_disabled_by_default">Nonaktif secara bawaan</string>
+    <string name="config_create_empty">Buat konfigurasi kosong</string>
+    <string name="config_create_empty_hint">Setelah dibuat, gunakan “Tambah tugas” untuk memilih tugas dari katalog</string>
+    <string name="config_empty_default_name">Konfigurasi kosong</string>
+    <string name="config_rename_title">Ganti nama konfigurasi</string>
+
+    <string name="tasks_search_placeholder">Cari nama atau deskripsi tugas</string>
+    <string name="tasks_search_clear">Hapus pencarian</string>
+    <string name="tasks_add_hint">Tugas yang dicentang ditambahkan sesuai urutan pilihan; tugas yang sama dapat ditambahkan lagi</string>
+    <string name="tasks_confirm_add">Tambah yang dipilih</string>
+    <string name="tasks_confirm_add_count">Tambah yang dipilih (%1$d)</string>
+
+    <string name="home_project">Proyek</string>
+    <string name="home_project_loading">Memuat ProjectInterface…</string>
+    <string name="home_project_load_failed">Gagal memuat proyek</string>
+    <string name="home_diagnostics_summary">Diagnostik: %1$d</string>
+    <string name="home_diagnostics_expand">Tampilkan diagnostik</string>
+    <string name="home_diagnostics_collapse">Sembunyikan diagnostik</string>
+
+    <string name="phase_unavailable">Tidak tersedia: %1$s</string>
+    <string name="phase_idle">Tidak aktif</string>
+    <string name="phase_preparing">Menyiapkan</string>
+    <string name="phase_running">Berjalan</string>
+    <string name="phase_stopping">Menghentikan</string>
+    <string name="result_cancelled">Dibatalkan</string>
+    <string name="result_failed">Gagal: %1$s</string>
+
+    <string name="settings_group_task">Pengaturan tugas</string>
+    <string name="settings_group_task_desc">Disediakan oleh resource proyek dan diterapkan pada setiap proses</string>
+    <string name="settings_section_global_option">Umum</string>
+    <string name="settings_section_resource_option">Resource</string>
+    <string name="settings_section_controller_option">Kontroler</string>
+    <string name="settings_section_display">Tampilan</string>
+    <string name="settings_section_other">Lainnya</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_style">Gaya tema</string>
+    <string name="settings_follow_system">Ikuti sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_pure_dark">Hitam pekat</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_run_mode">Mode berjalan</string>
+    <string name="settings_run_mode_background">Mode latar belakang</string>
+    <string name="settings_run_mode_foreground">Mode latar depan</string>
+    <string name="settings_resource">Server</string>
+    <string name="settings_no_resources">Proyek tidak menyediakan server yang dapat dipilih</string>
+    <string name="settings_controller">Kontroler</string>
+    <string name="settings_reload_project">Muat ulang proyek</string>
+    <string name="settings_about">Tentang</string>
+    <string name="settings_version">Versi</string>
+    <string name="settings_framework">MaaFramework</string>
+    <string name="settings_about_contact">Kontak</string>
+    <string name="settings_about_license">Lisensi</string>
+    <string name="settings_about_repository">Repositori</string>
+
+    <string name="notification_channel_run">Eksekusi tugas</string>
+    <string name="notification_channel_run_desc">Tetap aktif selama proses agar aplikasi tidak dihentikan sistem</string>
+    <string name="notification_channel_focus">Pesan proyek</string>
+    <string name="notification_channel_focus_desc">Notifikasi yang diminta proyek PI saat berjalan</string>
+    <string name="notification_focus_title">Pesan proyek</string>
+    <string name="notification_run_preparing">Menyiapkan</string>
+    <string name="notification_run_running">Sedang menjalankan</string>
+    <string name="notification_run_stopping">Sedang menghentikan</string>
+</resources>

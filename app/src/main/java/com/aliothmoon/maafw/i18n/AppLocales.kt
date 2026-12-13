@@ -17,7 +17,11 @@ object AppLanguagePolicy {
     fun projectLocaleTag(appLocaleTag: String?, systemLocaleTag: String): String {
         val requested = appLocaleTag?.takeIf { it.isNotBlank() } ?: systemLocaleTag
         val language = requested.replace('_', '-').substringBefore('-').lowercase()
-        return if (language == "en") "en" else "zh-CN"
+        return when (language) {
+            "en" -> "en"
+            "id" -> "id"
+            else -> "zh-CN"
+        }
     }
 
     /**

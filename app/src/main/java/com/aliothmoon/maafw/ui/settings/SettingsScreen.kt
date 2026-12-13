@@ -626,6 +626,7 @@ private fun LanguageChoice(state: SessionUiState, onIntent: (SessionIntent) -> U
         null to stringResource(R.string.settings_follow_system),
         "zh-CN" to "简体中文",
         "en" to "English",
+        "id" to "Bahasa Indonesia",
     )
     // 选中态用本地 state 立即回显：切到效果相同的档位（如 跟随系统(中文) ↔ 简体中文）
     // 不触发 Activity 重建，重新读 AppLocales 的时机不会到来
@@ -633,7 +634,11 @@ private fun LanguageChoice(state: SessionUiState, onIntent: (SessionIntent) -> U
         mutableStateOf(
             when (val tag = AppLocales.currentTag()) {
                 null -> null
-                else -> if (tag.startsWith("zh")) "zh-CN" else "en"
+                else -> when {
+                    tag.startsWith("zh") -> "zh-CN"
+                    tag.startsWith("id") -> "id"
+                    else -> "en"
+                }
             },
         )
     }

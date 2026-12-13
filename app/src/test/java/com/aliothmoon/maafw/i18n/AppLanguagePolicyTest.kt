@@ -29,6 +29,12 @@ class AppLanguagePolicyTest {
         assertEquals("zh-CN", AppLanguagePolicy.projectLocaleTag("zh-TW", "en-US"))
     }
 
+    @Test
+    fun `印尼语应用与系统语言映射到印尼语 PI`() {
+        assertEquals("id", AppLanguagePolicy.projectLocaleTag("id-ID", "zh-CN"))
+        assertEquals("id", AppLanguagePolicy.projectLocaleTag(null, "id-ID"))
+    }
+
     private val zh = LocaleListCompat.forLanguageTags("zh-CN")
     private val en = LocaleListCompat.forLanguageTags("en")
     private val none = LocaleListCompat.getEmptyLocaleList()
