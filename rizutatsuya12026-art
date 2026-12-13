@@ -1,0 +1,4 @@
+git remote set-url origin https://github.com/rizutatsuya12026-art/PetitMeow.git
+git add .
+git commit -m "Add Indonesian localization"
+git push origin main
